@@ -1,176 +1,378 @@
 import Link from 'next/link';
-import { ArrowRight, Gift, Star, Zap, Shield, Users } from 'lucide-react';
+import { ArrowRight, Zap, Shield, Database, Clock, Layers, Bot, ArrowUpRight } from 'lucide-react';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Get Your Free Gift — Give Away Something For Free or Low Ticket $5–$9',
+  title: 'Scale Core Operations and Launch Products 3x Faster — Without Increasing Headcount',
   description:
-    'Claim your exclusive free resource or grab our low-ticket offer for just $5–$9. Limited spots available — act now before they run out.',
+    'We assemble and operate SOPs — policy administration, underwriting, and claims — and build the stack to automate them. Agile, agentic systems that reduce TCO and speed up time-to-market by 3x.',
 };
 
-const benefits = [
+const outcomes = [
   {
-    icon: Zap,
-    title: 'Instant Access',
-    description: 'Get your resource delivered to your inbox immediately after signing up.',
+    stat: '3x',
+    label: 'Faster to Market',
+    description: 'Launch new insurance products in weeks instead of months or years.',
   },
   {
-    icon: Shield,
-    title: 'Zero Risk',
-    description: 'Completely free or as low as $5–$9. No hidden fees, no subscriptions.',
+    stat: '50%',
+    label: 'Cost Reduction',
+    description: 'Dramatically lower implementation costs and total cost of ownership.',
   },
   {
-    icon: Users,
-    title: 'Join 10,000+ Members',
-    description: 'Thousands of people already claimed this. Don\'t miss your chance.',
+    stat: '< 24h',
+    label: 'Rapid Iteration',
+    description: 'Configure product changes in one place. Deploy updates in minutes.',
+  },
+  {
+    stat: '100%',
+    label: 'Data Clarity',
+    description: 'Real-time access to clean, structured data across the entire policy lifecycle.',
   },
 ];
 
-const testimonials = [
-  { name: 'Sarah K.', role: 'Entrepreneur', quote: 'This completely changed how I approach my business. Worth every penny — and I got it free!' },
-  { name: 'Marcus T.', role: 'Marketing Lead', quote: 'I was skeptical at $0 cost but the value blew me away. Highly recommend.' },
-  { name: 'Priya R.', role: 'Founder', quote: 'Grabbed the $9 offer and immediately saw results. Best decision I made this month.' },
+const painPoints = [
+  {
+    icon: Clock,
+    title: 'Slow Product Development',
+    description: 'Legacy systems force you to sell outdated products while competitors ship in weeks.',
+  },
+  {
+    icon: Shield,
+    title: 'Punishing Upgrade Taxes',
+    description: 'Vendors charge massive fees just to update software — risking lost data in months-long migrations.',
+  },
+  {
+    icon: Layers,
+    title: 'Rigid Structures',
+    description: 'Your core technology forces you to configure products based on a vendor\'s restrictive design.',
+  },
+  {
+    icon: Database,
+    title: 'Chaotic Historical Records',
+    description: 'Complex endorsements create an intractable data mess where no one knows what a policy covered on a past date.',
+  },
+];
+
+const services = [
+  {
+    icon: Layers,
+    title: 'Core System Migration',
+    description: 'From legacy tools to modern, scalable infrastructure. We design and implement your full insurance revenue engine.',
+  },
+  {
+    icon: Zap,
+    title: 'Claims Adjudication',
+    description: 'Fully automated FNOL intake, adjudication, and processing — from fraud scoring to payout orchestration.',
+  },
+  {
+    icon: Bot,
+    title: 'Policy Underwriting',
+    description: 'End-to-end automated underwriting flows, from data extraction and enrichment to final binding decision.',
+  },
+  {
+    icon: ArrowUpRight,
+    title: 'Research & Development',
+    description: 'We engineer the backend data models and rating logic needed to launch entirely new lines of business rapidly.',
+  },
+];
+
+const steps = [
+  { phase: '01', title: 'Discovery', description: 'Stakeholder workshops, user interviews, and goals alignment to understand your product lifecycle.' },
+  { phase: '02', title: 'Audit & Mapping', description: 'Deep review of workflows, existing core structures, data models, and API integrations.' },
+  { phase: '03', title: 'Roadmap', description: 'Design the target architecture, automation plan, and implementation priorities for your new LOB or system.' },
+  { phase: '04', title: 'Build', description: 'Configure the core, implement automated workflows, and integrate your full stack.' },
+  { phase: '05', title: 'Enablement', description: 'Train teams, deliver playbooks, and ensure real adoption across underwriting and operations.' },
+  { phase: '06', title: 'Ongoing Partnership', description: 'Continuous improvement, strategic support, and long-term workflow evolution.' },
 ];
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-slate-950 text-white overflow-hidden">
-      {/* ── Ambient background glows ── */}
+    <main className="min-h-screen bg-[#101820] text-white overflow-hidden">
+      {/* ── Periwinkle glow halos — Affirm's depth signature ── */}
       <div aria-hidden className="pointer-events-none fixed inset-0 z-0">
-        <div className="absolute -top-40 -left-40 w-[700px] h-[700px] rounded-full bg-indigo-600/20 blur-[120px]" />
-        <div className="absolute top-1/3 right-0 w-[500px] h-[500px] rounded-full bg-violet-600/15 blur-[100px]" />
-        <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] rounded-full bg-emerald-500/10 blur-[100px]" />
+        <div className="absolute -top-40 left-1/2 -translate-x-1/2 w-[900px] h-[900px] rounded-full bg-[radial-gradient(44.05%_43.36%_at_52.67%_56.72%,_#9cadfc_0%,_#296a7d_54.81%,_transparent_100%)] opacity-60 blur-[80px]" />
+        <div className="absolute top-1/3 -right-20 w-[500px] h-[500px] rounded-full bg-[#9cadfc]/10 blur-[120px]" />
+        <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] rounded-full bg-[#9cadfc]/5 blur-[100px]" />
       </div>
 
       <div className="relative z-10">
-        {/* ── Top nav badge ── */}
-        <header className="flex items-center justify-center pt-8 px-6">
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 text-sm text-slate-300 backdrop-blur-md">
-            <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-            🎁 &nbsp;Limited-time offer — grab yours before it&apos;s gone
+        {/* ── Navigation ── */}
+        <header className="flex items-center justify-between max-w-[1320px] mx-auto px-6 py-5">
+          <div className="flex items-center gap-2">
+            <div className="w-8 h-8 rounded-full bg-[#4a4af4] flex items-center justify-center">
+              <span className="text-white text-[14px] font-medium font-[var(--font-display)]">H</span>
+            </div>
+            <span className="text-[14px] font-medium text-white font-[var(--font-display)] tracking-[0.25px]">Hermes</span>
           </div>
+          <nav className="hidden md:flex items-center gap-8">
+            <Link href="/services" className="text-[14px] text-[#9f9f9f] hover:text-white transition-colors font-[var(--font-display)]">Services</Link>
+            <Link href="/architecture" className="text-[14px] text-[#9f9f9f] hover:text-white transition-colors font-[var(--font-display)]">Architecture</Link>
+            <Link href="/outcomes" className="text-[14px] text-[#9f9f9f] hover:text-white transition-colors font-[var(--font-display)]">Outcomes</Link>
+            <Link
+              href="/form"
+              className="inline-flex items-center px-5 py-2.5 rounded-full bg-white text-[#101820] text-[14px] font-medium font-[var(--font-display)] hover:bg-[#9cadfc] transition-all duration-200"
+            >
+              Book an Audit
+            </Link>
+          </nav>
         </header>
 
         {/* ── Hero ── */}
-        <section className="max-w-5xl mx-auto px-6 pt-20 pb-16 text-center">
-          {/* Star rating */}
-          <div className="flex items-center justify-center gap-1 mb-6">
-            {[...Array(5)].map((_, i) => (
-              <Star key={i} className="w-5 h-5 fill-amber-400 text-amber-400" />
-            ))}
-            <span className="ml-2 text-slate-400 text-sm">4.9 / 5 from 2,300+ reviews</span>
+        <section className="max-w-[1320px] mx-auto px-6 pt-20 pb-24 text-center">
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 text-[12px] text-[#9f9f9f] backdrop-blur-md font-[var(--font-display)] tracking-[0.25px] mb-8">
+            <span className="w-2 h-2 rounded-full bg-[#2abc7a] animate-pulse" />
+            Partnering with modern and AI-native platforms
           </div>
 
-          {/* Main headline */}
-          <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight leading-[1.1] mb-6">
-            <span className="block text-white">Give Away Something</span>
-            <span className="block bg-gradient-to-r from-indigo-400 via-violet-400 to-emerald-400 bg-clip-text text-transparent">
-              For Free or Low Ticket
-            </span>
-            <span className="block text-white mt-1">
-              <span className="inline-flex items-center gap-3">
-                <Gift className="w-10 h-10 sm:w-14 sm:h-14 text-emerald-400 flex-shrink-0" />
-                <span className="text-emerald-300">$5 – $9</span>
-              </span>
+          <h1 className="font-[var(--font-display)] font-light text-[48px] sm:text-[56px] md:text-[76px] lg:text-[80px] leading-[1.1] tracking-[-3.2px] mb-6 max-w-5xl mx-auto">
+            <span className="block text-white">Scale Your Core</span>
+            <span className="block text-white">
+              Operations and{' '}
+              <span className="text-[#9cadfc]">Launch Products Faster</span>
             </span>
           </h1>
 
-          {/* Sub-headline */}
-          <p className="max-w-2xl mx-auto text-lg sm:text-xl text-slate-400 leading-relaxed mb-10">
-            Claim an exclusive resource that would normally cost hundreds — completely
-            free or for just a small token amount. No catch, no fluff. Pure value,
-            delivered straight to your inbox.
+          <p className="max-w-2xl mx-auto text-[18px] sm:text-[20px] text-[#9f9f9f] leading-[1.55] mb-10 font-[var(--font-body)]">
+            We assemble and operate Standard Operating Procedures — policy administration,
+            underwriting, and claims — and build the stack to automate them. Instead of
+            multi-year legacy upgrades, we build agile, agentic systems that reduce Total
+            Cost of Ownership and speed up time-to-market by 3x.
           </p>
 
-          {/* CTA buttons */}
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link
               href="/form"
-              id="hero-cta-primary"
-              className="group inline-flex items-center gap-3 px-8 py-4 rounded-2xl bg-gradient-to-r from-indigo-500 to-violet-600 text-white font-bold text-lg shadow-lg shadow-indigo-500/30 hover:shadow-indigo-500/50 hover:scale-[1.03] transition-all duration-200"
+              className="group inline-flex items-center gap-3 px-8 py-4 rounded-full bg-white text-[#101820] font-medium text-[15px] leading-[1.73] font-[var(--font-display)] shadow-none hover:bg-[#9cadfc] hover:shadow-[0_0_76px_rgba(156,173,252,0.25)] transition-all duration-200"
             >
-              <Gift className="w-5 h-5" />
-              Claim Your Free Gift Now
+              Book a Core Architecture Audit
               <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-200" />
             </Link>
-
             <Link
-              href="/form"
-              id="hero-cta-secondary"
-              className="inline-flex items-center gap-2 px-8 py-4 rounded-2xl border border-white/15 bg-white/5 backdrop-blur-sm text-slate-300 font-semibold text-lg hover:bg-white/10 hover:text-white transition-all duration-200"
+              href="/architecture"
+              className="inline-flex items-center gap-2 px-8 py-4 rounded-full border border-white/15 bg-transparent text-white font-medium text-[15px] leading-[1.73] font-[var(--font-display)] hover:bg-white/5 transition-all duration-200"
             >
-              Get it for $5–$9 →
+              See the Architecture
             </Link>
           </div>
 
-          {/* Micro-trust line */}
-          <p className="mt-5 text-sm text-slate-500">
-            🔒 No credit card required for the free version &nbsp;·&nbsp; Instant delivery
+          <p className="mt-5 text-[14px] text-[#6d6e71] font-[var(--font-body)]">
+            Working with forward-thinking insurance carriers, scaling MGAs, and insurtechs worldwide
           </p>
         </section>
 
-        {/* ── Benefits ── */}
-        <section className="max-w-5xl mx-auto px-6 py-16">
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
-            {benefits.map(({ icon: Icon, title, description }) => (
+        {/* ── Divider ── */}
+        <div className="max-w-[1320px] mx-auto px-6">
+          <div className="h-px bg-gradient-to-r from-transparent via-[#4a4af4] to-transparent opacity-50" />
+        </div>
+
+        {/* ── Outcomes ── */}
+        <section className="max-w-[1320px] mx-auto px-6 py-24">
+          <h2 className="text-center font-[var(--font-display)] font-light text-[48px] sm:text-[56px] leading-[1.1] tracking-0 text-white mb-4">
+            Proven Outcomes
+          </h2>
+          <p className="text-center text-[#9f9f9f] text-[18px] leading-[1.17] font-[var(--font-body)] mb-16 max-w-xl mx-auto">
+            Socotra guarantees significant operational and financial results for insurers.
+          </p>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            {outcomes.map(({ stat, label, description }) => (
+              <div
+                key={label}
+                className="group p-6 rounded-[24px] bg-[#0c0c14] border border-white/10 hover:shadow-[0_0_76px_rgba(156,173,252,0.25)] hover:border-[#9cadfc]/30 transition-all duration-300"
+              >
+                <div className="font-[var(--font-display)] font-light text-[56px] leading-none tracking-[-3.2px] text-[#9cadfc] mb-3">{stat}</div>
+                <h3 className="font-[var(--font-display)] font-normal text-[30px] leading-[1.1] tracking-[-0.6px] text-white mb-2">{label}</h3>
+                <p className="text-[#9f9f9f] text-[14px] leading-[1.43] font-[var(--font-body)]">{description}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* ── Divider ── */}
+        <div className="max-w-[1320px] mx-auto px-6">
+          <div className="h-px bg-gradient-to-r from-transparent via-[#4a4af4] to-transparent opacity-50" />
+        </div>
+
+        {/* ── Philosophy ── */}
+        <section className="max-w-[1320px] mx-auto px-6 py-24 text-center">
+          <h2 className="font-[var(--font-display)] font-light text-[48px] sm:text-[56px] leading-[1.1] tracking-0 text-white mb-6 max-w-4xl mx-auto">
+            The era of rigid, multi-million-dollar all-in-one platforms is{' '}
+            <span className="text-[#9cadfc]">over</span>.
+          </h2>
+          <p className="max-w-2xl mx-auto text-[18px] sm:text-[20px] text-[#9f9f9f] leading-[1.55] font-[var(--font-body)]">
+            The best MGAs and carriers don&apos;t buy a restrictive platform — they compose
+            an agile one. We assemble best-in-class tools instead of forcing all-in-one
+            platforms, allowing you to bypass vendor lock-in.
+          </p>
+        </section>
+
+        {/* ── Divider ── */}
+        <div className="max-w-[1320px] mx-auto px-6">
+          <div className="h-px bg-gradient-to-r from-transparent via-[#4a4af4] to-transparent opacity-50" />
+        </div>
+
+        {/* ── Pain Points ── */}
+        <section className="max-w-[1320px] mx-auto px-6 py-24">
+          <h2 className="text-center font-[var(--font-display)] font-light text-[48px] sm:text-[56px] leading-[1.1] tracking-0 text-white mb-4">
+            What We Solve
+          </h2>
+          <p className="text-center text-[#9f9f9f] text-[18px] leading-[1.17] font-[var(--font-body)] mb-16 max-w-xl mx-auto">
+            Legacy policy administration systems are slow, expensive, and fragile. We fix that.
+          </p>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            {painPoints.map(({ icon: Icon, title, description }) => (
               <div
                 key={title}
-                className="group relative p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-md hover:bg-white/8 hover:border-indigo-500/40 transition-all duration-300"
+                className="group p-6 rounded-[24px] bg-[#0c0c14] border border-white/10 hover:shadow-[0_0_76px_rgba(156,173,252,0.25)] hover:border-[#9cadfc]/30 transition-all duration-300"
               >
-                <div className="w-11 h-11 rounded-xl bg-indigo-500/20 border border-indigo-500/30 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
-                  <Icon className="w-5 h-5 text-indigo-400" />
+                <div className="w-11 h-11 rounded-[16px] bg-[#4a4af4]/10 border border-[#4a4af4]/30 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
+                  <Icon className="w-5 h-5 text-[#9cadfc]" />
                 </div>
-                <h3 className="font-bold text-white mb-2">{title}</h3>
-                <p className="text-slate-400 text-sm leading-relaxed">{description}</p>
+                <h3 className="font-[var(--font-display)] font-normal text-[30px] leading-[1.1] tracking-[-0.6px] text-white mb-2">{title}</h3>
+                <p className="text-[#9f9f9f] text-[14px] leading-[1.43] font-[var(--font-body)]">{description}</p>
               </div>
             ))}
           </div>
         </section>
 
-        {/* ── Social proof / Testimonials ── */}
-        <section className="max-w-5xl mx-auto px-6 py-16">
-          <h2 className="text-center text-2xl sm:text-3xl font-bold text-white mb-10">
-            What people are saying
-          </h2>
+        {/* ── Divider ── */}
+        <div className="max-w-[1320px] mx-auto px-6">
+          <div className="h-px bg-gradient-to-r from-transparent via-[#4a4af4] to-transparent opacity-50" />
+        </div>
+
+        {/* ── Data & Automation ── */}
+        <section className="max-w-[1320px] mx-auto px-6 py-24">
+          <div className="max-w-3xl mx-auto text-center mb-16">
+            <h2 className="font-[var(--font-display)] font-light text-[48px] sm:text-[56px] leading-[1.1] tracking-0 text-white mb-6">
+              Structured for underwriters.{' '}
+              <span className="text-[#9cadfc]">Ready for agents.</span>
+            </h2>
+            <p className="text-[18px] sm:text-[20px] text-[#9f9f9f] leading-[1.55] font-[var(--font-body)]">
+              AI agents are only as good as the data they can read. We build core systems
+              your underwriting and claims teams can actually use.
+            </p>
+          </div>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
-            {testimonials.map(({ name, role, quote }) => (
+            <div className="p-6 rounded-[24px] bg-[#0c0c14] border border-white/10 hover:shadow-[0_0_12px_rgba(156,173,252,0.25)] transition-all duration-300">
+              <div className="w-11 h-11 rounded-[16px] bg-[#2abc7a]/10 border border-[#2abc7a]/30 flex items-center justify-center mb-4">
+                <Database className="w-5 h-5 text-[#2abc7a]" />
+              </div>
+              <h3 className="font-[var(--font-display)] font-normal text-[30px] leading-[1.1] tracking-[-0.6px] text-white mb-2">Clean Data, Not a Graveyard</h3>
+              <p className="text-[#9f9f9f] text-[14px] leading-[1.43] font-[var(--font-body)]">
+                A clean, structured data model — Policyholder, Policy, Exposure, Peril —
+                where real relationships exist and every record means something.
+              </p>
+            </div>
+            <div className="p-6 rounded-[24px] bg-[#0c0c14] border border-white/10 hover:shadow-[0_0_12px_rgba(156,173,252,0.25)] transition-all duration-300">
+              <div className="w-11 h-11 rounded-[16px] bg-[#4a4af4]/10 border border-[#4a4af4]/30 flex items-center justify-center mb-4">
+                <Bot className="w-5 h-5 text-[#9cadfc]" />
+              </div>
+              <h3 className="font-[var(--font-display)] font-normal text-[30px] leading-[1.1] tracking-[-0.6px] text-white mb-2">Context That Stays Live</h3>
+              <p className="text-[#9f9f9f] text-[14px] leading-[1.43] font-[var(--font-body)]">
+                Emails, phone calls, claims history, and data enrichment are always in sync.
+                Human teams and Hermes agents always work from the same facts.
+              </p>
+            </div>
+            <div className="p-6 rounded-[24px] bg-[#0c0c14] border border-white/10 hover:shadow-[0_0_12px_rgba(156,173,252,0.25)] transition-all duration-300">
+              <div className="w-11 h-11 rounded-[16px] bg-[#ffca61]/10 border border-[#ffca61]/30 flex items-center justify-center mb-4">
+                <Zap className="w-5 h-5 text-[#ffca61]" />
+              </div>
+              <h3 className="font-[var(--font-display)] font-normal text-[30px] leading-[1.1] tracking-[-0.6px] text-white mb-2">A Pipeline That Moves Itself</h3>
+              <p className="text-[#9f9f9f] text-[14px] leading-[1.43] font-[var(--font-body)]">
+                Risk enrichment, underwriting scoring, task routing, and policy issuance
+                wired end-to-end — quotes turn into bound policies whether you&apos;re at your desk or not.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        {/* ── Divider ── */}
+        <div className="max-w-[1320px] mx-auto px-6">
+          <div className="h-px bg-gradient-to-r from-transparent via-[#4a4af4] to-transparent opacity-50" />
+        </div>
+
+        {/* ── Core Services ── */}
+        <section className="max-w-[1320px] mx-auto px-6 py-24">
+          <h2 className="text-center font-[var(--font-display)] font-light text-[48px] sm:text-[56px] leading-[1.1] tracking-0 text-white mb-4">
+            Core Services
+          </h2>
+          <p className="text-center text-[#9f9f9f] text-[18px] leading-[1.17] font-[var(--font-body)] mb-16 max-w-xl mx-auto">
+            From legacy audit to full operational autonomy.
+          </p>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            {services.map(({ icon: Icon, title, description }) => (
               <div
-                key={name}
-                className="p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-md"
+                key={title}
+                className="group p-6 rounded-[24px] bg-[#0c0c14] border border-white/10 hover:shadow-[0_0_76px_rgba(156,173,252,0.25)] hover:border-[#9cadfc]/30 transition-all duration-300"
               >
-                <div className="flex gap-1 mb-3">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="w-4 h-4 fill-amber-400 text-amber-400" />
-                  ))}
+                <div className="w-11 h-11 rounded-[16px] bg-[#4a4af4]/10 border border-[#4a4af4]/30 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
+                  <Icon className="w-5 h-5 text-[#9cadfc]" />
                 </div>
-                <p className="text-slate-300 text-sm leading-relaxed mb-4">&ldquo;{quote}&rdquo;</p>
-                <div>
-                  <p className="font-semibold text-white text-sm">{name}</p>
-                  <p className="text-slate-500 text-xs">{role}</p>
-                </div>
+                <h3 className="font-[var(--font-display)] font-normal text-[30px] leading-[1.1] tracking-[-0.6px] text-white mb-2">{title}</h3>
+                <p className="text-[#9f9f9f] text-[14px] leading-[1.43] font-[var(--font-body)]">{description}</p>
+              </div>
+            ))}
+          </div>
+          <div className="text-center mt-10">
+            <Link
+              href="/services"
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-white/15 bg-transparent text-white font-medium text-[14px] leading-[1.73] font-[var(--font-display)] hover:bg-white/5 transition-all duration-200"
+            >
+              View All Services
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+          </div>
+        </section>
+
+        {/* ── Divider ── */}
+        <div className="max-w-[1320px] mx-auto px-6">
+          <div className="h-px bg-gradient-to-r from-transparent via-[#4a4af4] to-transparent opacity-50" />
+        </div>
+
+        {/* ── Implementation Process ── */}
+        <section className="max-w-[1320px] mx-auto px-6 py-24">
+          <h2 className="text-center font-[var(--font-display)] font-light text-[48px] sm:text-[56px] leading-[1.1] tracking-0 text-white mb-4">
+            How We Build
+          </h2>
+          <p className="text-center text-[#9f9f9f] text-[18px] leading-[1.17] font-[var(--font-body)] mb-16 max-w-xl mx-auto">
+            A structured process from legacy audit to full operational autonomy.
+          </p>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {steps.map(({ phase, title, description }) => (
+              <div
+                key={phase}
+                className="p-6 rounded-[24px] bg-[#0c0c14] border border-white/10 hover:shadow-[0_0_12px_rgba(156,173,252,0.25)] transition-all duration-300"
+              >
+                <div className="font-[var(--font-display)] font-light text-[56px] leading-none tracking-[-3.2px] text-[#4a4af4]/40 mb-3">{phase}</div>
+                <h3 className="font-[var(--font-display)] font-normal text-[30px] leading-[1.1] tracking-[-0.6px] text-white mb-2">{title}</h3>
+                <p className="text-[#9f9f9f] text-[14px] leading-[1.43] font-[var(--font-body)]">{description}</p>
               </div>
             ))}
           </div>
         </section>
 
-        {/* ── Bottom CTA banner ── */}
-        <section className="max-w-3xl mx-auto px-6 py-16 text-center">
-          <div className="relative p-10 rounded-3xl bg-gradient-to-br from-indigo-600/30 to-violet-700/30 border border-indigo-500/30 backdrop-blur-md overflow-hidden">
-            <div aria-hidden className="absolute inset-0 bg-gradient-to-br from-indigo-600/10 to-transparent" />
+        {/* ── Divider ── */}
+        <div className="max-w-[1320px] mx-auto px-6">
+          <div className="h-px bg-gradient-to-r from-transparent via-[#4a4af4] to-transparent opacity-50" />
+        </div>
+
+        {/* ── Bottom CTA ── */}
+        <section className="max-w-3xl mx-auto px-6 py-24 text-center">
+          <div className="relative p-10 rounded-[24px] bg-[#0c0c14] border border-[#9cadfc]/20 shadow-[0_0_76px_rgba(156,173,252,0.15)] overflow-hidden">
+            <div aria-hidden className="absolute inset-0 bg-[radial-gradient(44.05%_43.36%_at_52.67%_56.72%,_#9cadfc_0%,_transparent_80%)] opacity-20" />
             <div className="relative z-10">
-              <Gift className="w-12 h-12 text-emerald-400 mx-auto mb-4" />
-              <h2 className="text-3xl sm:text-4xl font-extrabold text-white mb-3">
-                Ready to claim yours?
+              <h2 className="font-[var(--font-display)] font-light text-[48px] sm:text-[50px] leading-[1.17] tracking-0 text-white mb-3">
+                Ready to escape legacy?
               </h2>
-              <p className="text-slate-300 mb-8 max-w-lg mx-auto">
-                Join thousands who already grabbed this offer. Takes less than 60 seconds to sign up.
+              <p className="text-[#9f9f9f] mb-8 max-w-lg mx-auto text-[18px] leading-[1.17] font-[var(--font-body)]">
+                Book a core architecture audit. We&apos;ll map your current stack, identify
+                automation opportunities, and design a path to 3x faster product launches.
               </p>
               <Link
                 href="/form"
-                id="bottom-cta"
-                className="group inline-flex items-center gap-3 px-8 py-4 rounded-2xl bg-gradient-to-r from-emerald-500 to-teal-500 text-slate-900 font-bold text-lg shadow-lg shadow-emerald-500/30 hover:shadow-emerald-500/50 hover:scale-[1.03] transition-all duration-200"
+                className="group inline-flex items-center gap-3 px-8 py-4 rounded-full bg-white text-[#101820] font-medium text-[15px] leading-[1.73] font-[var(--font-display)] shadow-none hover:bg-[#9cadfc] hover:shadow-[0_0_76px_rgba(156,173,252,0.25)] transition-all duration-200"
               >
-                Get Instant Access
+                Book a Core Architecture Audit
                 <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-200" />
               </Link>
             </div>
@@ -178,8 +380,48 @@ export default function Home() {
         </section>
 
         {/* ── Footer ── */}
-        <footer className="border-t border-white/5 py-8 text-center text-slate-600 text-sm">
-          <p>© {new Date().getFullYear()} Lead Agent. All rights reserved.</p>
+        <footer className="bg-[#101820] py-[60px] px-6">
+          <div className="max-w-[1320px] mx-auto">
+            <div className="grid grid-cols-1 sm:grid-cols-4 gap-10 mb-10">
+              <div>
+                <div className="flex items-center gap-2 mb-4">
+                  <div className="w-8 h-8 rounded-full bg-[#4a4af4] flex items-center justify-center">
+                    <span className="text-white text-[14px] font-medium font-[var(--font-display)]">H</span>
+                  </div>
+                  <span className="text-[14px] font-medium text-white font-[var(--font-display)]">Hermes</span>
+                </div>
+                <p className="text-[14px] text-[#6d6e71] font-[var(--font-body)] leading-[1.43]">
+                  Agentic core operations for modern insurers.
+                </p>
+              </div>
+              <div>
+                <h4 className="text-[14px] font-medium text-white font-[var(--font-display)] mb-4">Services</h4>
+                <ul className="space-y-2">
+                  <li><Link href="/services" className="text-[14px] text-[#6d6e71] hover:text-white transition-colors font-[var(--font-body)]">Core Migration</Link></li>
+                  <li><Link href="/services" className="text-[14px] text-[#6d6e71] hover:text-white transition-colors font-[var(--font-body)]">Claims Adjudication</Link></li>
+                  <li><Link href="/services" className="text-[14px] text-[#6d6e71] hover:text-white transition-colors font-[var(--font-body)]">Policy Underwriting</Link></li>
+                  <li><Link href="/services" className="text-[14px] text-[#6d6e71] hover:text-white transition-colors font-[var(--font-body)]">R&D</Link></li>
+                </ul>
+              </div>
+              <div>
+                <h4 className="text-[14px] font-medium text-white font-[var(--font-display)] mb-4">Platform</h4>
+                <ul className="space-y-2">
+                  <li><Link href="/architecture" className="text-[14px] text-[#6d6e71] hover:text-white transition-colors font-[var(--font-body)]">Architecture</Link></li>
+                  <li><Link href="/outcomes" className="text-[14px] text-[#6d6e71] hover:text-white transition-colors font-[var(--font-body)]">Outcomes</Link></li>
+                </ul>
+              </div>
+              <div>
+                <h4 className="text-[14px] font-medium text-white font-[var(--font-display)] mb-4">Company</h4>
+                <ul className="space-y-2">
+                  <li><Link href="/form" className="text-[14px] text-[#6d6e71] hover:text-white transition-colors font-[var(--font-body)]">Contact</Link></li>
+                </ul>
+              </div>
+            </div>
+            <div className="h-px bg-gradient-to-r from-transparent via-[#4a4af4] to-transparent opacity-50 mb-6" />
+            <p className="text-[12px] text-[#6d6e71] font-[var(--font-display)] tracking-[0.25px]">
+              © {new Date().getFullYear()} Hermes. All rights reserved.
+            </p>
+          </div>
         </footer>
       </div>
     </main>

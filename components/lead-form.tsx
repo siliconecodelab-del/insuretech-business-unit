@@ -45,8 +45,8 @@ export function LeadForm() {
   }
 
   return (
-    <div className="mx-auto max-w-xl p-6">
-      <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
+    <div className="mx-auto max-w-xl">
+      <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-8">
         <FieldSet>
           <FieldLegend>Contact Information</FieldLegend>
           <FieldDescription>
@@ -59,7 +59,7 @@ export function LeadForm() {
               render={({ field, fieldState }) => (
                 <Field data-invalid={fieldState.invalid}>
                   <FieldLabel htmlFor="email">
-                    Business Email <span className="text-destructive">*</span>
+                    Business Email <span className="text-[#ff6d50]">*</span>
                   </FieldLabel>
                   <Input
                     {...field}
@@ -86,7 +86,7 @@ export function LeadForm() {
                 render={({ field, fieldState }) => (
                   <Field data-invalid={fieldState.invalid}>
                     <FieldLabel htmlFor="name">
-                      Name <span className="text-destructive">*</span>
+                      Name <span className="text-[#ff6d50]">*</span>
                     </FieldLabel>
                     <Input
                       {...field}
@@ -150,7 +150,7 @@ export function LeadForm() {
         </FieldSet>
 
         <FieldSet>
-          <FieldLegend>Your Message</FieldLegend>
+          <FieldLegend variant="legend">Your Message</FieldLegend>
           <FieldDescription>
             Tell us about your project or inquiry.
           </FieldDescription>
@@ -161,7 +161,7 @@ export function LeadForm() {
               render={({ field, fieldState }) => (
                 <Field data-invalid={fieldState.invalid}>
                   <FieldLabel htmlFor="message">
-                    Message <span className="text-destructive">*</span>
+                    Message <span className="text-[#ff6d50]">*</span>
                   </FieldLabel>
                   <Textarea
                     {...field}
