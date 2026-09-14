@@ -101,9 +101,9 @@ export default function Home() {
         <header className="flex items-center justify-between max-w-[1320px] mx-auto px-6 py-5">
           <div className="flex items-center gap-2">
             <div className="w-8 h-8 rounded-full bg-[#4a4af4] flex items-center justify-center">
-              <span className="text-white text-[14px] font-medium font-[var(--font-display)]">H</span>
+              <span className="text-white text-[14px] font-medium font-[var(--font-display)]">IT</span>
             </div>
-            <span className="text-[14px] font-medium text-white font-[var(--font-display)] tracking-[0.25px]">Hermes</span>
+            <span className="text-[14px] font-medium text-white font-[var(--font-display)] tracking-[0.25px]">InsureTech</span>
           </div>
           <nav className="hidden md:flex items-center gap-8">
             <Link href="/services" className="text-[14px] text-[#9f9f9f] hover:text-white transition-colors font-[var(--font-display)]">Services</Link>
@@ -120,17 +120,14 @@ export default function Home() {
 
         {/* ── Hero ── */}
         <section className="max-w-[1320px] mx-auto px-6 pt-20 pb-24 text-center">
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 text-[12px] text-[#9f9f9f] backdrop-blur-md font-[var(--font-display)] tracking-[0.25px] mb-8">
-            <span className="w-2 h-2 rounded-full bg-[#2abc7a] animate-pulse" />
-            Partnering with modern and AI-native platforms
-          </div>
 
           <h1 className="font-[var(--font-display)] font-light text-[48px] sm:text-[56px] md:text-[76px] lg:text-[80px] leading-[1.1] tracking-[-3.2px] mb-6 max-w-5xl mx-auto">
             <span className="block text-white">Scale Your Core</span>
             <span className="block text-white">
-              Operations and{' '}
-              <span className="text-[#9cadfc]">Launch Products Faster</span>
+              Operations Without Increasing Headcount. {' '}
+              <span className="text-[#9cadfc]">Launch Insurance Products Faster</span>
             </span>
+
           </h1>
 
           <p className="max-w-2xl mx-auto text-[18px] sm:text-[20px] text-[#9f9f9f] leading-[1.55] mb-10 font-[var(--font-body)]">
@@ -145,14 +142,14 @@ export default function Home() {
               href="/form"
               className="group inline-flex items-center gap-3 px-8 py-4 rounded-full bg-white text-[#101820] font-medium text-[15px] leading-[1.73] font-[var(--font-display)] shadow-none hover:bg-[#9cadfc] hover:shadow-[0_0_76px_rgba(156,173,252,0.25)] transition-all duration-200"
             >
-              Book a Core Architecture Audit
+              Get your first 100 policies for Free
               <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-200" />
             </Link>
             <Link
               href="/architecture"
               className="inline-flex items-center gap-2 px-8 py-4 rounded-full border border-white/15 bg-transparent text-white font-medium text-[15px] leading-[1.73] font-[var(--font-display)] hover:bg-white/5 transition-all duration-200"
             >
-              See the Architecture
+              Free Product Consultation
             </Link>
           </div>
 
@@ -270,7 +267,7 @@ export default function Home() {
               <h3 className="font-[var(--font-display)] font-normal text-[30px] leading-[1.1] tracking-[-0.6px] text-white mb-2">Context That Stays Live</h3>
               <p className="text-[#9f9f9f] text-[14px] leading-[1.43] font-[var(--font-body)]">
                 Emails, phone calls, claims history, and data enrichment are always in sync.
-                Human teams and Hermes agents always work from the same facts.
+                Human teams and agents always work from the same facts.
               </p>
             </div>
             <div className="p-6 rounded-[24px] bg-[#0c0c14] border border-white/10 hover:shadow-[0_0_12px_rgba(156,173,252,0.25)] transition-all duration-300">
@@ -388,7 +385,7 @@ export default function Home() {
                   <div className="w-8 h-8 rounded-full bg-[#4a4af4] flex items-center justify-center">
                     <span className="text-white text-[14px] font-medium font-[var(--font-display)]">H</span>
                   </div>
-                  <span className="text-[14px] font-medium text-white font-[var(--font-display)]">Hermes</span>
+                  <span className="text-[14px] font-medium text-white font-[var(--font-display)]">InsureTech</span>
                 </div>
                 <p className="text-[14px] text-[#6d6e71] font-[var(--font-body)] leading-[1.43]">
                   Agentic core operations for modern insurers.
@@ -419,7 +416,7 @@ export default function Home() {
             </div>
             <div className="h-px bg-gradient-to-r from-transparent via-[#4a4af4] to-transparent opacity-50 mb-6" />
             <p className="text-[12px] text-[#6d6e71] font-[var(--font-display)] tracking-[0.25px]">
-              © {new Date().getFullYear()} Hermes. All rights reserved.
+              © {new Date().getFullYear()} Founder Synergy. All rights reserved.
             </p>
           </div>
         </footer>
